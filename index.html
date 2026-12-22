@@ -145,7 +145,7 @@
       <section id="zh-tw">
         <div class="notice">
           <strong>⚠️ ACLS 教學用途、安全警語與非官方附屬聲明</strong><br>
-          「Mock Code 演練助手：模擬學習與記錄」（以下稱「本應用程式」）僅供高級心臟救命術（ACLS）教學演練、AHA 指引考照練習與課堂計時記錄使用。<strong>若未確實熟悉真實操作順序、心律判讀與用藥規範，不僅會導致考照失誤，更可能在真實急救情境造成嚴重錯誤！</strong>本應用程式僅供學習與教學模擬復盤，不得作為真實情境處置依據或任何正式紀錄文件；實際應變請務必完成正規實體訓練並遵循美國心臟協會（AHA）最新官方指引與現場標準作業規範。<br><br>
+          「Mock Code 演練助手：模擬學習與記錄」（以下稱「本應用程式」）僅供高級心臟救命術（ACLS）教學演練、AHA 指引考照練習與課堂計時記錄使用，非醫療器材，不具備任何診斷或處置功能。<strong>若未確實熟悉真實操作順序、心律判讀與用藥規範，不僅會導致考照失誤，更可能在真實急救情境造成嚴重錯誤！</strong>本應用程式僅供學習與教學模擬復盤，不得作為真實情境處置依據或任何正式紀錄文件；實際應變請務必完成正規實體訓練並遵循美國心臟協會（AHA）最新官方指引與現場標準作業規範。<br><br>
           <strong>非官方附屬與商標聲明</strong>：本應用程式由 woieyufan EDUCATION 獨立開發，與美國心臟協會（American Heart Association, AHA）及美國外科醫師學會（American College of Surgeons, ACS / ATLS）無任何隸屬、合作、授權或背書關係。相關縮寫僅用於標註公開教學指引參考。
         </div>
 
@@ -163,8 +163,8 @@
         <ul>
           <li><strong>Google AdMob（橫幅、插頁式與選擇性獎勵式廣告）</strong>：
             <ul>
-              <li><strong>直版橫幅廣告（Banner）</strong>：僅於直版（Portrait）模式的主選單、學習模式與演練記錄模式底部顯示；橫版螢幕與抽考模式不顯示橫幅。</li>
-              <li><strong>插頁式廣告（Interstitial）</strong>：於學習或演練記錄模式結束時，或累積閱讀講義／按鍵功能說明超過 100 秒後觸發（具冷卻間隔保護；抽考模式不觸發）。</li>
+              <li><strong>直版橫幅廣告（Banner）</strong>：僅於直版（Portrait）模式的主選單、學習模式與演練記錄模式底部顯示；橫版螢幕、抽考模式與自動示範不顯示橫幅。</li>
+              <li><strong>插頁式廣告（Interstitial）</strong>：於學習或演練記錄模式結束時，或單次開啟講義／按鍵功能說明停留滿 100 秒關閉後觸發（具冷卻間隔保護；抽考模式與自動示範不觸發）。</li>
               <li><strong>選擇性獎勵式廣告（Rewarded）</strong>：僅當您主動點擊觀看以體驗進階功能 24 小時時觸發。</li>
               <li><strong>隱私與停止顯示</strong>：AdMob SDK 可能會依據 Google 隱私權政策收集裝置識別碼（如廣告 ID）、大略位置（依 IP 推估）、應用程式互動與當機／效能資料以放送廣告與防止詐欺；適用地區（如歐洲經濟區、英國與瑞士）提供 Google UMP 同意管理與隱私設定選項，您亦可於 Android 系統設定重置或停用個人化廣告，或購買一次性永久買斷方案後徹底停用所有廣告。詳見：<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隱私權政策</a> 與 <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google 廣告技術說明</a>。</li>
             </ul>
@@ -179,8 +179,8 @@
 
         <h2>三、裝置權限說明</h2>
         <ul>
-          <li><strong>網路連線與廣告 ID（INTERNET / ACCESS_NETWORK_STATE / AD_ID）</strong>：僅用於載入 Google AdMob 廣告、處理 UMP 隱私同意設定與驗證 Google Play 商店購買狀態；核心教學模擬與演練計時功能可離線運作。</li>
-          <li><strong>螢幕常亮（FLAG_KEEP_SCREEN_ON）</strong>：僅於演練操作頁面透過視窗旗標保持螢幕常亮（不索取系統額外背景權限），避免 CPR 計時與節拍器執行期間螢幕自動休眠，離開演練頁即自動釋放。</li>
+          <li><strong>網路連線與廣告 ID（INTERNET / ACCESS_NETWORK_STATE / AD_ID）</strong>：僅用於載入 Google AdMob 廣告、處理 UMP 隱私同意設定、檢查 Google Play 應用程式內更新（In-App Updates）與驗證 Google Play 商店購買狀態；核心教學模擬與演練計時功能可離線運作。</li>
+          <li><strong>螢幕常亮（FLAG_KEEP_SCREEN_ON）</strong>：僅於演練操作頁面透過視窗旗標保持螢幕常亮（本應用程式未主動申請背景 WAKE_LOCK 權限），避免 CPR 計時與節拍器執行期間螢幕自動休眠，離開演練頁即自動釋放。</li>
           <li><strong>系統分享（FileProvider）</strong>：僅於您主動匯出文字或 CSV 紀錄檔時提供暫存檔給您選擇的分享應用程式，不讀取您手機內其他檔案或相簿。</li>
         </ul>
 
@@ -207,7 +207,7 @@
       <section id="en-us" lang="en">
         <div class="notice">
           <strong>⚠️ ACLS Educational, Safety &amp; Non-Affiliation Notice</strong><br>
-          <strong>Mock Code Drill Sim</strong> (<code>com.woieyufan.mockcode_sim</code>, the "App") is built solely for Advanced Cardiovascular Life Support (ACLS) educational drills, AHA guideline study, and classroom timekeeping. <strong>Insufficient familiarity with official workflows and AHA guidelines can cause critical real-world mistakes.</strong> Always complete accredited hands-on ACLS courses and follow official institutional protocols and current American Heart Association (AHA) guidelines.<br><br>
+          <strong>Mock Code Drill Sim</strong> (<code>com.woieyufan.mockcode_sim</code>, the "App") is built solely for Advanced Cardiovascular Life Support (ACLS) educational drills, AHA guideline study, and classroom timekeeping. It is not a medical device and provides no diagnostic or treatment functionality. <strong>Insufficient familiarity with official workflows and AHA guidelines can cause critical real-world mistakes.</strong> Always complete accredited hands-on ACLS courses and follow official institutional protocols and current American Heart Association (AHA) guidelines.<br><br>
           <strong>Non-Affiliation &amp; Trademark Notice</strong>: This App is independently developed by woieyufan EDUCATION and is not affiliated with, endorsed by, sponsored by, or officially connected with the American Heart Association (AHA) or the American College of Surgeons (ACS / ATLS). All trademarks remain the property of their respective owners.
         </div>
 
@@ -223,8 +223,8 @@
         <ul>
           <li><strong>Google AdMob (Banner, Interstitial &amp; Optional Rewarded Ads)</strong>:
             <ul>
-              <li><strong>Portrait Banner Ads</strong>: Shown at the bottom in portrait orientation on the Home screen, Guided Learning, and Drill &amp; Log mode; omitted in landscape orientation and Quiz Exam mode.</li>
-              <li><strong>Interstitial Ads</strong>: May appear upon finishing Guided Learning or Drill &amp; Log sessions, or after reading the Study / Button Guide for 100+ seconds (subject to cooldown limits; never shown in Quiz Exam mode).</li>
+              <li><strong>Portrait Banner Ads</strong>: Shown at the bottom in portrait orientation on the Home screen, Guided Learning, and Drill &amp; Log mode; omitted in landscape orientation, Quiz Exam mode, and Auto-Demo.</li>
+              <li><strong>Interstitial Ads</strong>: May appear upon finishing Guided Learning or Drill &amp; Log sessions, or after closing the Study / Button Guide following a single visit of 100+ seconds (subject to cooldown limits; never shown in Quiz Exam mode or Auto-Demo).</li>
               <li><strong>Optional Rewarded Ads</strong>: Triggered only when you voluntarily watch an ad to try advanced features for 24 hours.</li>
               <li><strong>Privacy &amp; Ad Removal</strong>: Google AdMob may collect device identifiers (such as Advertising ID), approximate IP-based location, diagnostics/performance metrics, and ad interaction signals under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. In applicable regions (EEA, UK, Switzerland), Google UMP consent controls are provided, and you can reset or opt out of personalized ads anytime in Android Settings—or remove all ads permanently via the one-time upgrade.</li>
             </ul>
@@ -239,8 +239,8 @@
 
         <h2>3. Device Capabilities Used</h2>
         <ul>
-          <li><strong>Network &amp; Advertising ID (<code>INTERNET</code> / <code>ACCESS_NETWORK_STATE</code> / <code>AD_ID</code>)</strong>: Used solely for Google AdMob ads, UMP consent forms, and Google Play Billing verification. Core simulation and timing features work offline.</li>
-          <li><strong>Screen Keep-Awake (Window Flag)</strong>: Uses Android's window keep-screen-on flag only inside the drill workspace (requiring no background wake-lock permission) so the screen does not dim during CPR timing and metronome playback; automatically released upon exit.</li>
+          <li><strong>Network &amp; Advertising ID (<code>INTERNET</code> / <code>ACCESS_NETWORK_STATE</code> / <code>AD_ID</code>)</strong>: Used solely for Google AdMob ads, UMP consent forms, Google Play In-App Updates checks, and Google Play Billing verification. Core simulation and timing features work offline.</li>
+          <li><strong>Screen Keep-Awake (Window Flag)</strong>: Uses Android's window keep-screen-on flag only inside the drill workspace (no background wake-lock permission is actively requested by the App) so the screen does not dim during CPR timing and metronome playback; automatically released upon exit.</li>
           <li><strong>File Sharing</strong>: Used only when you export a drill log (<code>.txt</code> / <code>.csv</code>) via the system share sheet.</li>
         </ul>
 
